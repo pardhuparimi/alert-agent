@@ -1,0 +1,8 @@
+node_modules
+.DS_Store
+client/dist
+server/data
+server/.env
+client/playwright-report
+client/test-results
+.env*
